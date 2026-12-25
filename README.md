@@ -1,5 +1,7 @@
 # Free strong unimodality and a conjecture of Hasebe and Ueda
 
+Zenodo: [doi:10.5281/zenodo.24707919](https://doi.org/10.5281/zenodo.24707919) (all versions).
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem
 
 A probability measure μ on the real line is freely strongly unimodal if μ ⊞ ν is unimodal for every unimodal probability measure ν. The paper proves that only point masses have this property. This answers Problem 3.11 of T. Hasebe and Y. Ueda, *Large time unimodality for classical and free Brownian motions with initial distributions*, ALEA Lat. Am. J. Probab. Math. Stat. 15 (2018), 353–374. The witnesses do not depend on μ: if μ is not a point mass, then μ ⊞ (δ₀/100 + 99 U[0, L]/100) is not unimodal for all large L.
